@@ -30,7 +30,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
         val page = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(48, 96, 48, 48) }
-        page.addView(TextView(this).apply { text = "EasyFlow"; textSize = 34f })
+        page.addView(TextView(this).apply { text = "EasyFlow V2"; textSize = 34f })
         fun button(label: String, action: () -> Unit) = page.addView(Button(this).apply { text = label; isAllCaps = false; setOnClickListener { action() } })
         button("Scan QR") { scanner.launch(ScanOptions().setDesiredBarcodeFormats(ScanOptions.QR_CODE).setBeepEnabled(false)) }
         payee = TextView(this); page.addView(payee)
